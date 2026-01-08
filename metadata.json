@@ -1,0 +1,7 @@
+{
+  "name": "MathLens AI Solver",
+  "description": "Snap a photo of any math problem—from simple arithmetic to complex calculus—and get step-by-step AI-powered solutions instantly.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
